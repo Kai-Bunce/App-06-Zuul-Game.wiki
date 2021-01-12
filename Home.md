@@ -1,3 +1,5 @@
+Description: This game is based on the classic console based game Colossal Cave Adventure by Will Crowther (1975) and is very simple game. The player has to get to the end goal of getting their car keys which is in one of the rooms scattered around the university. While the player is going to room to room their sanity meter will go down by 5 starting at 50 ending at 0. If the player reaches 0 they lose the game so the goal is to get the car keys and get to the car before the sanity meter reaches 0
+
 Game Requirements: My game consists 5 rooms and is based on the classic Colossal Cave Adventure and the objective is to escape the building using the items which are hidden in the rooms which can be challenging to find. These items must be used to move ahead in the game and to complete the game.
 
 Item List: Car keys, Reception Key, Litre of water, 
