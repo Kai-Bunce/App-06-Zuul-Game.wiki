@@ -4,6 +4,9 @@ Game Requirements: My game consists 5 rooms and is based on the classic Colossal
 
 Item List: Car keys, Reception Key, Litre of water, 
 
+![Class Diagram](https://github.com/Kai-Bunce/App-06-Zuul-Game/blob/main/BlueJ-App06/App06%20Classes.jpg)
+
+
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
