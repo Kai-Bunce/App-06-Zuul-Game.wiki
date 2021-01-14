@@ -34,4 +34,7 @@ Item List: Car keys, Reception Key, Litre of water,
 | 19 | Error | "West" from lecture theatre | Error message | Error message | Works|
 | 20 | Error | "East" from lecture theatre | Error message | Error message | Works|
 
+Evaluation:
+I enjoyed making the game and I am happy with how it turned out. However there would of been some areas in which I would of liked to improve upon for example. 1: I would like to go more in-depth in each individual room and make it so they all have something unique and useful to the game as some rooms are barren and only have their general description. 2: Make it more challenging to pickup the items as the player can just walk in the room and pickup the item. 3: More rooms and items, I would like to add more rooms and items that the player can go to and pickup and then use as I feel as having more items would make the game more engaging. 4: Way to check what items the player has at the moment if the player picks up an item they have no way to look at what item they're carrying if they forget so I would like to create an inventory to check on what items they have. 5: Way to drop an item if needed as if the item is picked up it can't be dropped it's permanently in the players inventory.
+
 
