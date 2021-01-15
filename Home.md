@@ -4,7 +4,7 @@ Game Requirements: My game consists 5 rooms and is based on the classic Colossal
 
 Item List: Car keys, Reception Key, Litre of water, 
 
-![Case Diagram] (https://github.com/Kai-Bunce/App-06-Zuul-Game/blob/main/BlueJ-App06/App06%20Use%20Case.jpg)
+![Case Diagram](https://github.com/Kai-Bunce/App-06-Zuul-Game/blob/main/BlueJ-App06/App06%20Use%20Case.jpg)
 
 ![Class Diagram](https://github.com/Kai-Bunce/App-06-Zuul-Game/blob/main/BlueJ-App06/App06%20Classes.jpg)
 
